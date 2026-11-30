@@ -1,0 +1,12 @@
+{
+  "name": "14-teamthread-pusher",
+  "version": "1.0.0",
+  "description": "Low-Latency Workplace Channel Messenger (Blueprint #72)",
+  "main": "server.js",
+  "scripts": {
+    "test": "node --test tests/teamthread.test.js"
+  },
+  "keywords": ["slack-clone", "pusher", "realtime", "chat", "channels"],
+  "author": "Mahamudol Hasan Rahat",
+  "license": "MIT"
+}

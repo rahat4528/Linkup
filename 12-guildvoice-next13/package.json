@@ -1,0 +1,12 @@
+{
+  "name": "12-guildvoice-next13",
+  "version": "1.0.0",
+  "description": "Real-Time Community Server & Channel Platform (Blueprint #70)",
+  "main": "server.js",
+  "scripts": {
+    "test": "node --test tests/guildvoice.test.js"
+  },
+  "keywords": ["discord-clone", "next13", "channels", "voice-rooms", "chat"],
+  "author": "Mahamudol Hasan Rahat",
+  "license": "MIT"
+}

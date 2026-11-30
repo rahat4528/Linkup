@@ -1,0 +1,12 @@
+{
+  "name": "13-pulsechat-mern",
+  "version": "1.0.0",
+  "description": "Full-Stack Instant Messaging Workspace (Blueprint #71)",
+  "main": "server.js",
+  "scripts": {
+    "test": "node --test tests/pulsechat.test.js"
+  },
+  "keywords": ["whatsapp-clone", "mern", "instant-messaging", "realtime-sync"],
+  "author": "Mahamudol Hasan Rahat",
+  "license": "MIT"
+}

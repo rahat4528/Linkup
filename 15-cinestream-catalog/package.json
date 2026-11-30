@@ -1,0 +1,12 @@
+{
+  "name": "15-cinestream-catalog",
+  "version": "1.0.0",
+  "description": "Subscription On-Demand Movie Portal (Blueprint #73)",
+  "main": "server.js",
+  "scripts": {
+    "test": "node --test tests/cinestream.test.js"
+  },
+  "keywords": ["netflix-clone", "video-catalog", "streaming", "movies"],
+  "author": "Mahamudol Hasan Rahat",
+  "license": "MIT"
+}

@@ -1,12 +1,12 @@
 # Linkup
 
-Linkup is an open-source mono-repository containing 10 independent, standalone, production-ready applications in the domains of social networking, communication, media distribution, and creative tooling.
+Linkup is an open-source mono-repository containing 19 independent, standalone, production-ready applications in the domains of social networking, communication, media distribution, and creative tooling.
 
 Each application is strictly decoupled with its own distinct frontend, backend, database schema, container orchestration, automated test suite, and operational documentation. There is zero runtime coupling or shared databases between applications.
 
 ---
 
-## The 10 Applications
+## The 19 Applications
 
 1. **`01-social-media-platform` — Social Media Platform**
    A community networking platform featuring user profiles, bidirectional connections, multi-media feeds, public and private interest groups, community events with RSVP tracking, real-time notifications, and tiered content visibility.
@@ -38,6 +38,33 @@ Each application is strictly decoupled with its own distinct frontend, backend, 
 10. **`10-meme-generator` — Graphic & Meme Generator**
     An interactive graphic creation studio with a layered canvas editor, custom typography, image manipulation, sticker overlays, and client/server parity image rendering.
 
+11. **`11-careergraph-connect` — Professional Networking & Feed Portal**
+    A professional networking and feed portal (LinkedIn clone) with persistent profiles, experience graphing, chronological post composer with media attachments, reactions, and connections.
+
+12. **`12-guildvoice-next13` — Community Server & Channel Platform**
+    A community server and communications platform (Discord clone) built on Next.js 13 App Router concepts with categorized text/audio/video channels, role moderation, and WebSockets.
+
+13. **`13-pulsechat-mern` — Full-Stack Instant Messaging Workspace**
+    A split-pane real-time messaging workspace (WhatsApp clone) with MongoDB change-stream broadcasting, live delivery receipts, and conversation search.
+
+14. **`14-teamthread-pusher` — Low-Latency Workplace Channel Messenger**
+    A workplace team messenger (Slack clone) powered by Pusher real-time event broadcasting, presence indicators, typing indicators, and message history hydration.
+
+15. **`15-cinestream-catalog` — Subscription On-Demand Movie Portal**
+    An on-demand movie streaming catalog (Netflix clone) with multi-profile selection gate, maturity limit filtering, hero banners, search, and video modal preview.
+
+16. **`16-vidtube-studio` — Video Upload, Playback & Discovery Platform**
+    A video discovery platform (YouTube clone) featuring dynamic category chips, keyword query filtering, view counter metrics, channel subscriptions, and interactive comments.
+
+17. **`17-sounddeck-client` — Web-Based Track Streaming & Playlist Player**
+    A 3-zone audio streaming client (Spotify web client) with OAuth tokens, user playlist management, instant song search, and persistent bottom playback bar.
+
+18. **`18-pocketbeat-mini` — Lightweight Audio Deck & Track Controller**
+    A compact music player and card controller with reactive audio events, click-to-seek progress scrubber, duration formatting, and favorite heart toggles.
+
+19. **`19-meetroom-rtc` — Live Multi-Participant Video Conferencing Suite**
+    A real-time video conference suite (Zoom clone) with unique room generation, peer-to-peer WebRTC signaling handshakes, dynamic grid layouts, and call controls.
+
 ---
 
 ## Deployment Status & GitHub Repositories
@@ -56,6 +83,15 @@ All projects are hosted in the Linkup monorepo with dedicated directories. Cloud
 | 08 | Real-Time Video Conferencing | [GitHub Code](https://github.com/rahat4528/Linkup/tree/main/08-video-conferencing-app) | **Not Deployed** | **Not Deployed** | Local Containerized / Ready |
 | 09 | Podcast Publishing Platform | [GitHub Code](https://github.com/rahat4528/Linkup/tree/main/09-podcast-platform) | **Not Deployed** | **Not Deployed** | Local Containerized / Ready |
 | 10 | Graphic & Meme Editor | [GitHub Code](https://github.com/rahat4528/Linkup/tree/main/10-meme-generator) | **Not Deployed** | **Not Deployed** | Local Containerized / Ready |
+| 11 | Professional Networking (CareerGraph) | [GitHub Code](https://github.com/rahat4528/Linkup/tree/main/11-careergraph-connect) | **Not Deployed** | **Not Deployed** | Local Containerized / Ready |
+| 12 | Community Server & Channels (GuildVoice) | [GitHub Code](https://github.com/rahat4528/Linkup/tree/main/12-guildvoice-next13) | **Not Deployed** | **Not Deployed** | Local Containerized / Ready |
+| 13 | Instant Messaging (PulseChat) | [GitHub Code](https://github.com/rahat4528/Linkup/tree/main/13-pulsechat-mern) | **Not Deployed** | **Not Deployed** | Local Containerized / Ready |
+| 14 | Workplace Messenger (TeamThread) | [GitHub Code](https://github.com/rahat4528/Linkup/tree/main/14-teamthread-pusher) | **Not Deployed** | **Not Deployed** | Local Containerized / Ready |
+| 15 | Movie Streaming Catalog (CineStream) | [GitHub Code](https://github.com/rahat4528/Linkup/tree/main/15-cinestream-catalog) | **Not Deployed** | **Not Deployed** | Local Containerized / Ready |
+| 16 | Video Platform (VidTube) | [GitHub Code](https://github.com/rahat4528/Linkup/tree/main/16-vidtube-studio) | **Not Deployed** | **Not Deployed** | Local Containerized / Ready |
+| 17 | Music Streaming Client (SoundDeck) | [GitHub Code](https://github.com/rahat4528/Linkup/tree/main/17-sounddeck-client) | **Not Deployed** | **Not Deployed** | Local Containerized / Ready |
+| 18 | Audio Deck & Controller (PocketBeat) | [GitHub Code](https://github.com/rahat4528/Linkup/tree/main/18-pocketbeat-mini) | **Not Deployed** | **Not Deployed** | Local Containerized / Ready |
+| 19 | Video Conferencing Suite (MeetRoom) | [GitHub Code](https://github.com/rahat4528/Linkup/tree/main/19-meetroom-rtc) | **Not Deployed** | **Not Deployed** | Local Containerized / Ready |
 
 ---
 

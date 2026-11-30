@@ -1,0 +1,12 @@
+{
+  "name": "16-vidtube-studio",
+  "version": "1.0.0",
+  "description": "Video Upload, Playback & Discovery Platform (Blueprint #74)",
+  "main": "server.js",
+  "scripts": {
+    "test": "node --test tests/vidtube.test.js"
+  },
+  "keywords": ["youtube-clone", "video-sharing", "streaming", "player"],
+  "author": "Mahamudol Hasan Rahat",
+  "license": "MIT"
+}

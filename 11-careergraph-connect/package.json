@@ -1,0 +1,12 @@
+{
+  "name": "11-careergraph-connect",
+  "version": "1.0.0",
+  "description": "Professional Networking & Feed Portal (Blueprint #69)",
+  "main": "server.js",
+  "scripts": {
+    "test": "node --test tests/careergraph.test.js"
+  },
+  "keywords": ["linkedin-clone", "professional-network", "feed", "graph"],
+  "author": "Mahamudol Hasan Rahat",
+  "license": "MIT"
+}

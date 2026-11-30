@@ -1,0 +1,12 @@
+{
+  "name": "19-meetroom-rtc",
+  "version": "1.0.0",
+  "description": "Live Multi-Participant Video Conferencing Suite (Blueprint #77)",
+  "main": "server.js",
+  "scripts": {
+    "test": "node --test tests/meetroom.test.js"
+  },
+  "keywords": ["zoom-clone", "webrtc", "video-conferencing", "signaling", "p2p"],
+  "author": "Mahamudol Hasan Rahat",
+  "license": "MIT"
+}

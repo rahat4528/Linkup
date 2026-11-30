@@ -1,0 +1,12 @@
+{
+  "name": "17-sounddeck-client",
+  "version": "1.0.0",
+  "description": "Web-Based Track Streaming & Playlist Player (Blueprint #75)",
+  "main": "server.js",
+  "scripts": {
+    "test": "node --test tests/sounddeck.test.js"
+  },
+  "keywords": ["spotify-clone", "audio-streaming", "music-player", "playlists"],
+  "author": "Mahamudol Hasan Rahat",
+  "license": "MIT"
+}

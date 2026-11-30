@@ -1,0 +1,12 @@
+{
+  "name": "18-pocketbeat-mini",
+  "version": "1.0.0",
+  "description": "Lightweight Audio Deck & Track Controller (Blueprint #76)",
+  "main": "server.js",
+  "scripts": {
+    "test": "node --test tests/pocketbeat.test.js"
+  },
+  "keywords": ["mini-player", "audio-engine", "music-card", "scrubber"],
+  "author": "Mahamudol Hasan Rahat",
+  "license": "MIT"
+}

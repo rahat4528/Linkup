@@ -1,0 +1,7 @@
+{
+  "name": "21-arenacast-iptv",
+  "version": "1.0.0",
+  "description": "Live Esports & Gaming Channel Stream Aggregator (Blueprint #89)",
+  "scripts": { "test": "node --test tests/arenacast.test.js" },
+  "license": "MIT"
+}

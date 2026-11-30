@@ -1,0 +1,7 @@
+{
+  "name": "22-grandmaster-lila",
+  "version": "1.0.0",
+  "description": "Real-Time Online Chess Arena & Match Server (Blueprint #90)",
+  "scripts": { "test": "node --test tests/grandmaster.test.js" },
+  "license": "MIT"
+}

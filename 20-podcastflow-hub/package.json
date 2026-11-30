@@ -1,0 +1,7 @@
+{
+  "name": "20-podcastflow-hub",
+  "version": "1.0.0",
+  "description": "Audio Episode Publishing & Listener Directory (Blueprint #78)",
+  "scripts": { "test": "node --test tests/podcastflow.test.js" },
+  "license": "MIT"
+}

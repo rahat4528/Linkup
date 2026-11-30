@@ -1,12 +1,12 @@
 # Linkup
 
-Linkup is an open-source mono-repository containing 19 independent, standalone, production-ready applications in the domains of social networking, communication, media distribution, and creative tooling.
+Linkup is an open-source mono-repository containing 22 independent, standalone, production-ready applications in the domains of social networking, communication, media distribution, and creative tooling.
 
 Each application is strictly decoupled with its own distinct frontend, backend, database schema, container orchestration, automated test suite, and operational documentation. There is zero runtime coupling or shared databases between applications.
 
 ---
 
-## The 19 Applications
+## The 22 Applications
 
 1. **`01-social-media-platform` — Social Media Platform**
    A community networking platform featuring user profiles, bidirectional connections, multi-media feeds, public and private interest groups, community events with RSVP tracking, real-time notifications, and tiered content visibility.
@@ -65,6 +65,15 @@ Each application is strictly decoupled with its own distinct frontend, backend, 
 19. **`19-meetroom-rtc` — Live Multi-Participant Video Conferencing Suite**
     A real-time video conference suite (Zoom clone) with unique room generation, peer-to-peer WebRTC signaling handshakes, dynamic grid layouts, and call controls.
 
+20. **`20-podcastflow-hub` — Audio Episode Publishing & Listener Directory**
+    A podcast creator and listener hub with episode publishing, category discovery, persistent global audio bar, and listener subscription feeds.
+
+21. **`21-arenacast-iptv` — Live Esports & Gaming Channel Stream Aggregator**
+    An M3U/IPTV playlist parser and live esports channel aggregator with automated stream reachability validation and channel switching.
+
+22. **`22-grandmaster-lila` — Real-Time Online Chess Arena & Match Server**
+    An authoritative online chess server inspired by Lichess with server-side move validation, rating matchmaking, clocks with increments, and PGN archiving.
+
 ---
 
 ## Deployment Status & GitHub Repositories
@@ -92,6 +101,9 @@ All projects are hosted in the Linkup monorepo with dedicated directories. Cloud
 | 17 | Music Streaming Client (SoundDeck) | [GitHub Code](https://github.com/rahat4528/Linkup/tree/main/17-sounddeck-client) | **Not Deployed** | **Not Deployed** | Local Containerized / Ready |
 | 18 | Audio Deck & Controller (PocketBeat) | [GitHub Code](https://github.com/rahat4528/Linkup/tree/main/18-pocketbeat-mini) | **Not Deployed** | **Not Deployed** | Local Containerized / Ready |
 | 19 | Video Conferencing Suite (MeetRoom) | [GitHub Code](https://github.com/rahat4528/Linkup/tree/main/19-meetroom-rtc) | **Not Deployed** | **Not Deployed** | Local Containerized / Ready |
+| 20 | Podcast Directory (PodcastFlow) | [GitHub Code](https://github.com/rahat4528/Linkup/tree/main/20-podcastflow-hub) | **Not Deployed** | **Not Deployed** | Local Containerized / Ready |
+| 21 | Esports IPTV Aggregator (ArenaCast) | [GitHub Code](https://github.com/rahat4528/Linkup/tree/main/21-arenacast-iptv) | **Not Deployed** | **Not Deployed** | Local Containerized / Ready |
+| 22 | Chess Arena Server (Grandmaster) | [GitHub Code](https://github.com/rahat4528/Linkup/tree/main/22-grandmaster-lila) | **Not Deployed** | **Not Deployed** | Local Containerized / Ready |
 
 ---
 
